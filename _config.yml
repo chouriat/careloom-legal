@@ -1,0 +1,5 @@
+title: CareLoom
+description: Terms, privacy and account deletion for the CareLoom app
+theme: jekyll-theme-primer
+exclude:
+  - README.md
